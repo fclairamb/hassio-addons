@@ -1,0 +1,19 @@
+name: SolidPing
+version: "0.65.0"
+slug: solidping
+description: Uptime monitoring with status pages, incidents and on-call
+url: https://github.com/fclairamb/hassio-addons/tree/main/solidping
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+ports:
+  4000/tcp: 4000
+ports_description:
+  4000/tcp: SolidPing web interface and API
+webui: "http://[HOST]:[PORT:4000]"
+privileged:
+  - NET_RAW
+backup: hot

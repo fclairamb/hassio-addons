@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Add-on version follows the SolidPing image tag in the Dockerfile",
+      "managerFilePatterns": ["/^solidping/config\\.yaml$/"],
+      "matchStrings": ["version: \"(?<currentValue>\\d+\\.\\d+\\.\\d+)\""],
+      "depNameTemplate": "ghcr.io/fclairamb/solidping",
+      "datasourceTemplate": "docker"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchDepNames": ["ghcr.io/fclairamb/solidping"],
+      "groupName": "solidping",
+      "automerge": true
+    }
+  ]
+}
