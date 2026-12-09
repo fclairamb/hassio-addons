@@ -7,8 +7,6 @@ arch:
   - amd64
   - aarch64
 init: false
-startup: application
-boot: auto
 ports:
   4000/tcp: 4000
 ports_description:
@@ -16,4 +14,3 @@ ports_description:
 webui: "http://[HOST]:[PORT:4000]"
 privileged:
   - NET_RAW
-backup: hot
