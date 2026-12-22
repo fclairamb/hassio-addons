@@ -25,4 +25,4 @@ ICMP checks need the `NET_RAW` capability, which the add-on requests.
 
 ## Support
 
-Issues: https://github.com/fclairamb/solidping/issues
+Issues: https://github.com/solidping/solidping/issues
