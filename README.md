@@ -5,7 +5,7 @@
 ## Install
 
 1. In Home Assistant, go to **Settings > Add-ons > Add-on Store**.
-2. Open the menu (top right), **Repositories**, and add `https://github.com/fclairamb/hassio-addons`.
+2. Open the menu (top right), **Repositories**, and add `https://github.com/solidping/hassio-addons`.
 3. Find **SolidPing** in the store and click **Install**.
 
 ## Add-ons
