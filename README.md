@@ -1,6 +1,6 @@
 # SolidPing add-ons for Home Assistant
 
-[![Open your Home Assistant instance and show the add add-on repository dialog with this repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Ffclairamb%2Fhassio-addons)
+[![Open your Home Assistant instance and show the add add-on repository dialog with this repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fsolidping%2Fhassio-addons)
 
 ## Install
 
@@ -12,4 +12,4 @@
 
 - [SolidPing](solidping/): uptime monitoring with status pages, incidents and on-call.
 
-The add-on is built from the published `ghcr.io/fclairamb/solidping` image (amd64, aarch64).
+The add-on is built from the published `ghcr.io/solidping/solidping` image (amd64, aarch64).
