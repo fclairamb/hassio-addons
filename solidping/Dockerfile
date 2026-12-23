@@ -1,7 +1,7 @@
 # The published image is multi-arch (amd64, arm64), so the add-on builds from it
 # instead of from a Home Assistant base image. renovate: keep in sync with the
 # version in config.yaml.
-FROM ghcr.io/solidping/solidping:0.73.0
+FROM ghcr.io/solidping/solidping:0.77.0
 
 # The Supervisor mounts the add-on's /data owned by root; the image's nonroot
 # user could not write the SQLite database there.
