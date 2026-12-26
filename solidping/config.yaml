@@ -1,5 +1,5 @@
 name: SolidPing
-version: "0.78.0"
+version: "0.78.1"
 slug: solidping
 description: Uptime monitoring with status pages, incidents and on-call
 url: https://github.com/solidping/hassio-addons/tree/main/solidping
